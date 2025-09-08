@@ -1,0 +1,54 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+/* --- The header section --- */
+.myheader {
+  text-align: center;
+}
+
+/* --- The sidebar section --- */
+.mysidebar {
+  text-align: center;
+}
+
+.circular-image {
+  width: 150px;
+  height: 150px;
+  clip-path: circle(50% at 50% 50%);
+  object-fit: cover;
+  transform: rotate(-10deg);
+}
+
+.linkpara {
+  text-align: center;
+}
+.link {
+  color: black;
+  text-decoration: none;
+  padding: 5px 20px;
+  }
+
+.link:hover {
+  text-decoration: underline;
+}
+
+.currentlink {
+  background-color: black;
+  color: white;
+}
+
+/* --- The main section --- */
+.mymain {
+  background-image: radial-gradient(circle, #c7ff1e, #0080a7);
+  padding: 50px;
+}
+
+/* --- The footer section --- */
+.myfooter {
+  text-align: center;
+}
